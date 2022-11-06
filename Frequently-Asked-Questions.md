@@ -13,3 +13,7 @@ No. It can also be used to check laptops, or in a lab to pentest IOTs. SpyGuard 
 #### 3. Can it be used to capture Ethernet communications?
 
 Not today, but we are looking to do that (as a bridge) for the next versions. This in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices such as printers or computers.  
+
+#### 4. Can I have it fully standalone, without two WiFi interfaces?
+
+Yes, you can buy a Linux tablet with LTE/5G capabilities in order to run it everywhere.
