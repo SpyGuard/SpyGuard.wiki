@@ -2,7 +2,7 @@
 
 #### 1. SpyGuard hasn't detected anything malicious, I'm safe?
 
-No. SpyGuard intercept network flows from the analysed device and tries to find something abnormal from them. Therefore, SpyGuard can only detect live and communicating implants from infected devices. Some implants can easily prevent to be intercepted or hide their malicious communications in legitimate communications. Moreover, you may have your cloud accounts compromised instead or your smartphone, and that, SpyGuard cannot verify them for you.
+No. SpyGuard intercept network flows from the analysed device and tries to find something abnormal from them. Therefore, SpyGuard can only detect live and communicating implants from infected devices. Some implants can easily prevent to be intercepted or hide their malicious communications in legitimate network flows. Moreover, you may have your cloud accounts compromised instead or your smartphone, and that, SpyGuard cannot verify them for you.
 
 > If you really think that your device is - or have been - compromised, do not hesitate to check it via other open source projects such as [MVT](https://github.com/mvt-project/mvt) from Amnesty.
 
