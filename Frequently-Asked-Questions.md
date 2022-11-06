@@ -10,6 +10,6 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 No. It can also be used to check laptops, or in a lab to pentest IOTs. SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs, look at data transmitted by alarm systems etc. Several users already use it solely as a laboratory interception station, just to generate network captures. 
 
-#### 3. It can be used to capture Ethernet communications?
+#### 3. Can it be used to capture Ethernet communications?
 
-Not today, but we are looking to do that (as a bridge) for the next versions in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices.  
+Not today, but we are looking to do that (as a bridge) for the next versions. This in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices such as printers or computers.  
