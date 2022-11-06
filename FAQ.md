@@ -1,0 +1,15 @@
+
+
+**1. SpyGuard hasn't detected anything malicious, I'm safe?**
+
+No. SpyGuard intercept network flows from the analysed device and tries to find something abnormal from them. Therefore, SpyGuard can only detect live and communicating implants from infected devices. Some implants can easily prevent to be intercepted or hide their malicious communications in legitimate communications. Moreover, you may have your cloud accounts compromised instead or your smartphone, and that, SpyGuard cannot verify them for you.
+
+> If you really think that your device is - or have been - compromised, do not hesitate to check it via other open source projects such as [MVT](https://github.com/mvt-project/mvt) from Amnesty.
+
+**2. Is SpyGuard reserved to test smartphones?**
+
+No. It can also be used to check laptops, or in a lab to pentest IOTs. SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs, look at data transmitted by alarm systems etc. Several users already use it solely as a laboratory interception station, just to generate network captures. 
+
+**3. It can be used to capture Ethernet communications?**
+
+Not today, but we are looking to do that (as a bridge) for the next versions in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices.  
