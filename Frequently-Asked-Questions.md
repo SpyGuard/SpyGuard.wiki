@@ -8,12 +8,14 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 #### 2. Is SpyGuard reserved to test smartphones?
 
-No. It can also be used to check laptops, or in a lab to pentest IOTs. SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs, look at data transmitted by alarm systems etc. Several users already use it solely as a laboratory interception station, just to generate network captures. 
+No. It can also be used to check laptops, or in a lab to pentest IOTs. Several users already use it solely as a laboratory interception station, just to generate network captures. 
+
+> SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs or look at data transmitted by alarm systems. 
 
 #### 3. Can it be used to capture Ethernet communications?
 
 Not today, but we are looking to do that (as a bridge) for the next versions. This in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices such as printers or computers.  
 
-#### 4. Can I have it fully standalone, without two WiFi interfaces?
+#### 4. Can I have it in a fully standalone, without two WiFi interfaces?
 
-Yes, you can buy a Linux tablet with LTE/5G capabilities in order to run it everywhere.
+Yes, you can buy a Linux tablet with LTE/5G capabilities in order to run it everywhere (approx $350).
