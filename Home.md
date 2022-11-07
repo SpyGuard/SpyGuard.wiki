@@ -8,20 +8,22 @@ As it uses WiFi, SpyGuard can be used against a wide range of devices, such as s
 
 * Most of the code have been refactored in order to be more stable and fast;
 * New design embedding a taskbar for tablet implementation;
-* Better WiFi handling from the frontend;
-* Backend access from the frontend (vice versa);
+* Better WiFi handling in the front-end;
+* Full code review (deleting some stuff, adding other); 
+* Back-end access from the front-end (vice versa);
 * All of the network operations are now using nmcli;
 * Suricata is now the only engine used during the detection;
 * TLSv1.3 and JARM ready by actively requesting the remote servers;
 * New DOH and DUAL use IOCs tags;
 * Reports now contain the activated detection methods;
 * Displaying uncategorized hosts in the report;
-* Possiblity to whitelist hosts from the frontend;
-* Watchers management from the backend;
-* Selection of IOC type for detection in backend;
-* Pre-compliled Javascript for a quicker installation;
-* Non connected detection (only on knwon IOCs such as Domains, IPs, CIDRs);
-* Updated whitelist and IOCs list;
+* Possiblity to whitelist hosts from the front-end;
+* Watchers management from the back-end;
+* Selection of specific IOC type for detection in the back-end;
+* Pre-compliled Javascript files for a quicker installation;
+* Non connected detection (only on known IOCs such as Domains, IPs, CIDRs);
+* Updated whitelist and IOCs list (need more updates);
 * AZERTY / QUERTY keyboards;
 * Errors logging during the analysis;
-*  ... and much more!
+* Dozens of bugs hunted and corrected;
+* ... and much more!
