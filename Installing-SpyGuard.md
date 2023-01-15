@@ -34,6 +34,7 @@ We will not cover the installation of SpyGuard in kiosk mode here. However, if y
 @xset s noblank
 @sed -i 's/"exited_cleanly": false/"exited_cleanly": true/' ~/.config/chromium-browser Default/Preferences
 @chromium-browser --noerrdialogs --kiosk http://localhost:8000 --incognito --disable-translateautostart
+@pcmanfm -d
 ```
 
 This works like a charm with SpyGuard. 
