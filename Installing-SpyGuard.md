@@ -15,7 +15,7 @@ Then, follow the instructions displayed in your terminal.
 
 ### Choosing the right network interfaces
 
-To choose the network interfaces, you need to go in the backend (accessible from `https://localhost:8443`) and then, click on `Manage device > Network config`. Two interfaces need to be specified, the first one **Wireless AP interface** is the one used by the system to create the WiFi ephemeral access point. The second one, **Internet link interface**, is the interface connected to the Internet (Ethernet, wwlan, WiFi etc.).
+To choose the network interfaces, you need to go in the backend (accessible from `https://localhost:8443`) and then, click on `Manage device > Network config`. Two interfaces need to be specified, the first one **Wireless AP interface** is the one used by the system to create the WiFi ephemeral access point. The second one, **Internet link interface**, is the interface connected to the Internet (Ethernet, wwlan, WiFi etc.). **If you are installing it on a Raspberry Pi, please look at the common issues at the bottom of this page.**
 
 > If you have two WiFi interfaces and want to use one for the access point and the other for the internet link, we strongly encourage you to choose the physical one (eg. `wlan0` or `wlp***0`) for the access point. This will avoid some problems related to access point creation when the dongle don't have the right drivers installed. 
 
