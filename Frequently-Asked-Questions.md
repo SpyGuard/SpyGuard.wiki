@@ -8,9 +8,7 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 #### 2. Is SpyGuard reserved to test smartphones?
 
-No. It can also be used to check laptops, or in a lab to pentest IOTs. Several users already use it solely as a laboratory interception station, just to generate network captures. 
-
-> SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs or look at data transmitted by alarm systems. 
+No. It can also be used to check laptops, or in a lab to pentest IOTs. Several users already use it solely as a laboratory interception station, just to generate network captures. For example, SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs or look at data transmitted by alarm systems. 
 
 #### 3. Can it be used to capture Ethernet communications?
 
