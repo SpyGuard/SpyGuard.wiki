@@ -4,7 +4,7 @@
 
 No. SpyGuard intercept network flows from the analysed device and tries to find something abnormal from them. Therefore, SpyGuard can only detect live and communicating implants from infected devices. Some implants can easily prevent to be intercepted or hide their malicious communications in legitimate network flows. Moreover, you may have your cloud accounts compromised instead or your smartphone, and that, SpyGuard cannot verify them for you.
 
-> If you really think that your device is - or have been - compromised, do not hesitate to check it via other open source projects such as [MVT](https://github.com/mvt-project/mvt) from Amnesty.
+> If you really think that your device is - or have been - compromised, do not hesitate to check it via other open source projects such as [MVT](https://github.com/mvt-project/mvt) from Amnesty. SpyGuard focuses on analyzing data that is sent across networks, while MVT concentrates on examining the applications and logs from the device being analyzed.
 
 #### 2. Is SpyGuard reserved to test smartphones?
 
