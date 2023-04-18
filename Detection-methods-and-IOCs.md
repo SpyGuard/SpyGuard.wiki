@@ -10,7 +10,7 @@ The Spyguard detection engine was designed with the understanding gained from ob
 6. Communication over plain HTTP or without prior DNS request. 
 7. Communication to a domain name with a suspicious top-level domain.
 8. Communication to a TOR node.
-9. Communication to one of the more than 1,000 networks known for malicious activities.
+9. Communication to one of the more than 1,000 networks ranges known for malicious activities.
 
 ## Indicators of compromise (IOCs) from third parties publications
 
