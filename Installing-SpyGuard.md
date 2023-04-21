@@ -6,7 +6,7 @@ This page shows you how to install Spyguard on a Linux computer in few steps. Bu
 If you meet these two requirements, you can go on and clone the repository by opening a terminal (`CTRL` + `ALT` + `T`) and then, execute these commands: 
 
 ```
-cd /tmp/ && git clone https://github.com/felixaime/spyguard
+cd /tmp/ && git clone https://github.com/spyguard/spyguard
 cd spyguard && sudo bash install.sh
 ```
 
