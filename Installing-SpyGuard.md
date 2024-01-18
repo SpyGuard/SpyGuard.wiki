@@ -41,5 +41,10 @@ This works like a charm with SpyGuard.
 
 ### Common issues
 
-#### 1. Network Manager not activated by default on Raspberry Pi
-You need to have `Network Manager` as your default network manager. This is not the case with Raspberry Pi. If you are on Raspberry Pi, you need to activate it by going to `raspi-config` then `6. Advanced options`, AA Network config` and finally select `2. Network Manager`. Beware, it will lose your connection config. Therefore, do it via Ethernet or via the Graphic environment. 
+#### 1. NetworkManager not activated by default on Raspberry Pi OS based on Debian 11 (bullseye)
+
+You need to have `NetworkManager` as your default network manager. This is not the case with Raspberry Pi OS based on Debian version 11 (bullseye). If you use an Raspberry Pi OS based on Debian 11, you need to activate it by going to `raspi-config` then `6. Advanced options`, `AA Network config` and finally select `2. NetworkManager`. Beware, it will lose your connection config. Therefore, do it via Ethernet or via the Graphic environment.
+
+At Debian 12 (bookworm) based Raspberry Pi OS the `NetworkManager` is already your default network manager.
+
+With `lsb_release -a` you can check which version of Debian is installed on your system.
