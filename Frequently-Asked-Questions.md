@@ -16,4 +16,4 @@ Not today, but we are looking to do that (as a bridge) for the next versions. Th
 
 #### 4. Can I have it in a fully standalone, without two WiFi interfaces?
 
-Yes, you can buy a Linux tablet with LTE/5G capabilities in order to run it everywhere (approx $350).
+Yes, you can buy a tablet which can be used with Linux (not an Android Tablet) with LTE/5G capabilities in order to run it everywhere (approx $350). 
