@@ -18,6 +18,6 @@ No. It can also be used to check laptops, or in a lab to pentest IOTs. Several u
 
 Not today, but we are looking to do that (as a bridge) for the next versions. This in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices such as printers or computers.  
 
-#### 4. Can I have it in a fully standalone, without two WiFi interfaces?
+#### 5. Can I have it in a fully standalone, without two WiFi interfaces?
 
 Yes, you can buy a tablet which can be used with Linux (not an Android Tablet) with LTE/5G capabilities in order to run it everywhere (approx $350). Beware, you need to have good knowledge in Linux to do such installation.
