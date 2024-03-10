@@ -10,7 +10,7 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 We take privacy very seriously; therefore, SpyGuard does not send any data derived from your use to a remote server. At the start of a new interception session, files from the previous one are deleted. Moreover, as data are stored in `/tmp/`, they are erased with every reboot of the device.
 
-#### 3. Is SpyGuard reserved to test smartphones?
+#### 3. Is SpyGuard exclusively used for testing smartphones against spywares?
 
 No. It can also be used to check laptops, or in a lab to pentest IOTs. Several users already use it solely as a laboratory interception station, just to generate network captures. For example, SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs or look at data transmitted by alarm systems. 
 
