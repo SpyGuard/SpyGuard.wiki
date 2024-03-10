@@ -8,7 +8,7 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 #### 2. I'm worried that Spyguard steal my device communications.
 
-We take privacy very seriously; therefore, SpyGuard does not send any data derived from your use to a remote server. At the start of a new interception session, files from the previous one are deleted. Moreover, all data are erased with every reboot of the device.
+We take privacy very seriously; therefore, SpyGuard does not send any data derived from your use to a remote server. At the start of a new interception session, files from the previous one are deleted. Moreover, as data are stored in `/tmp/`, they are erased with every reboot of the device.
 
 #### 3. Is SpyGuard reserved to test smartphones?
 
