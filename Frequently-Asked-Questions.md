@@ -6,11 +6,15 @@ No. SpyGuard intercept network flows from the analysed device and tries to find 
 
 > If you really think that your device is - or have been - compromised, do not hesitate to check it via other open source projects such as [MVT](https://github.com/mvt-project/mvt) from Amnesty or [AndroidQF](https://github.com/botherder/androidqf). SpyGuard focuses on analyzing data that is sent across network, while MVT or AndroidQF concentrate on examining the applications and logs from the device being analyzed.
 
-#### 2. Is SpyGuard reserved to test smartphones?
+#### 2. I'm worried that Spyguard steal my device communications.
+
+We take privacy very seriously; therefore, SpyGuard does not send any data derived from your use to a remote server. At the start of a new interception session, files from the previous one are deleted. Moreover, all data are erased with every reboot of the device.
+
+#### 3. Is SpyGuard reserved to test smartphones?
 
 No. It can also be used to check laptops, or in a lab to pentest IOTs. Several users already use it solely as a laboratory interception station, just to generate network captures. For example, SpyGuard has been used by its developer to get update servers easily from several kinds of IOTs or look at data transmitted by alarm systems. 
 
-#### 3. Can it be used to capture Ethernet communications?
+#### 4. Can it be used to capture Ethernet communications?
 
 Not today, but we are looking to do that (as a bridge) for the next versions. This in order to be connected to other kind of devices such as a lab LTE/5G network or entreprise devices such as printers or computers.  
 
