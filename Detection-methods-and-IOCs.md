@@ -1,16 +1,18 @@
 ## Detection rules
 
-The Spyguard detection engine was designed with the understanding gained from observing cyber espionage campaigns conducted by malicious actors against governments and civil society. This engine has been developed with specific rules that will trigger an alert when they are meet in the analyzed network flow, such as:
+The Spyguard detection engine was designed based on insights gained from observing cyber espionage campaigns conducted by malicious actors targeting governments and civil society organizations. The engine has been developed with a set of specific detection rules that trigger an alert when matched within the analyzed network traffic. Examples include:
 
-1. Use of a TLS certificate that is not issued by a trusted certificate authority. 
-2. Use of certificates from services such as Let's Encrypt or ZeroSSL.
-3. Use of name servers from anonymous registrar services.
-4. Communication over HTTP/HTTPS on a non-standard port.
-5. Recent purchase of a domain name (less than one year).
-6. Communication over plain HTTP or without prior DNS request. 
-7. Communication to a domain name with a suspicious top-level domain.
-8. Communication to a TOR node.
-9. Communication to one of the more than 1,000 networks ranges known for malicious activities.
+1. Use of a TLS certificate that is not issued by a trusted certificate authority.
+2. Use of certificates issued by services such as Let's Encrypt or ZeroSSL.
+3. Use of name servers provided by anonymous registrar services.
+4. Communication over HTTP or HTTPS on a non-standard port.
+5. Recent registration of a domain name (less than 18 months old).
+6. Communication over plain HTTP or communication without a preceding DNS request.
+7. Communication with a domain name using a suspicious top-level domain (TLD).
+8. Communication with a Tor node.
+9. Communication with one of more than 1,000 network ranges known for malicious activity.
+10. Communication with an ASN known to host malicious infrastructure.
+11. Domain not present in the Cisco Umbrella database.
 
 ## Indicators of compromise (IOCs) from third parties publications
 
